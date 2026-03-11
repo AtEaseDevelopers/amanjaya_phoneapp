@@ -1,0 +1,2 @@
+/Users/nivlekv/Desktop/Source/vanmobileapps/van_sales/android/app/.cxx/RelWithDebInfo/is211u21/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/nivlekv/Desktop/Source/vanmobileapps/van_sales/android/app/.cxx/RelWithDebInfo/is211u21/armeabi-v7a/CMakeFiles/rebuild_cache.dir

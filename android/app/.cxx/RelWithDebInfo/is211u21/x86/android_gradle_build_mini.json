@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/nivlekv/development/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/nivlekv/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/nivlekv/Desktop/Source/vanmobileapps/van_sales/android/app/.cxx/RelWithDebInfo/is211u21/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/nivlekv/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/nivlekv/Desktop/Source/vanmobileapps/van_sales/android/app/.cxx/RelWithDebInfo/is211u21/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

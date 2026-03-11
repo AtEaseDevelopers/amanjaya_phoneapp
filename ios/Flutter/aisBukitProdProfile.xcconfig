@@ -1,0 +1,6 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"
+#include "Generated.xcconfig"
+
+ASSET_PREFIX=aisBukitProd
+BUNDLE_NAME=Ais Bukit
+BUNDLE_DISPLAY_NAME=Ais Bukit

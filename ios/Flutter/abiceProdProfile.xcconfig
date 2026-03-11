@@ -1,0 +1,6 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"
+#include "Generated.xcconfig"
+
+ASSET_PREFIX=abiceProd
+BUNDLE_NAME=A Tube Ice
+BUNDLE_DISPLAY_NAME=A Tube Ice

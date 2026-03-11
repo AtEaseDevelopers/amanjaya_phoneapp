@@ -1,0 +1,66 @@
+android {
+    flavorDimensions += "flavor-type"
+
+    productFlavors {
+        iceDev {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.ice.dev"
+            resValue "string", "app_name", "[Dev] At Ease Van Sales"
+        }
+        iceProd {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.ice"
+            resValue "string", "app_name", "At Ease Van Sales"
+        }
+        abiceDev {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.abice.dev"
+            resValue "string", "app_name", "[Dev] A Tube Ice"
+        }
+        abiceProd {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.abice"
+            resValue "string", "app_name", "A Tube Ice"
+        }
+        everestIceDev {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.everest.dev"
+            resValue "string", "app_name", "[Dev] Everest Aisvaram"
+        }
+        everestIceProd {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.everest"
+            resValue "string", "app_name", "Everest Aisvaram"
+        }
+        aisBukitDev {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.aisbukit.dev"
+            resValue "string", "app_name", "[Dev] Ais Bukit"
+        }
+        aisBukitProd {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.aisbukit"
+            resValue "string", "app_name", "Ais Bukit"
+        }
+        bioNanoDev {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.bionano.dev"
+            resValue "string", "app_name", "[Dev] Bio Nano Van Sales"
+        }
+        bioNanoProd {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.bionano"
+            resValue "string", "app_name", "Bio Nano Van Sales"
+        }
+        amanjayaDev {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.amanjaya.dev"
+            resValue "string", "app_name", "[Dev] Aman Jaya"
+        }
+        amanjayaProd {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.amanjaya"
+            resValue "string", "app_name", "Aman Jaya"
+        }
+    }
+}

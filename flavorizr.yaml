@@ -1,0 +1,71 @@
+flavors:
+  iceDev:
+    app:
+      name: "[Dev] At Ease Van Sales"
+    android:
+      applicationId: "com.atease.vsm.ice.dev"
+    ios:
+      bundleId: "com.atease.vsm.ice.dev"
+  iceProd:
+    app:
+      name: "At Ease Van Sales"
+    android:
+      applicationId: "com.atease.vsm.ice"
+    ios:
+      bundleId: "com.atease.vsm.ice"
+  abiceDev:
+    app:
+      name: "[Dev] A Tube Ice"
+    android:
+      applicationId: "com.atease.vsm.abice.dev"
+    ios:
+      bundleId: "com.atease.vsm.abice.dev"
+  abiceProd:
+    app:
+      name: "A Tube Ice"
+    android:
+      applicationId: "com.atease.vsm.abice"
+    ios:
+      bundleId: "com.atease.vsm.abice"
+  everestIceDev:
+    app:
+      name: "[Dev] Everest Aisvaram"
+    android:
+      applicationId: "com.atease.vsm.everest.dev"
+    ios:
+      bundleId: "com.atease.vsm.everest.dev"
+  everestIceProd:
+    app:
+      name: "Everest Aisvaram"
+    android:
+      applicationId: "com.atease.vsm.everest"
+    ios:
+      bundleId: "com.atease.vsm.everest"
+  aisBukitDev:
+    app:
+      name: "[Dev] Ais Bukit"
+    android:
+      applicationId: "com.atease.vsm.aisbukit.dev"
+    ios:
+      bundleId: "com.atease.vsm.aisbukit.dev"
+  aisBukitProd:
+    app:
+      name: "Ais Bukit"
+    android:
+      applicationId: "com.atease.vsm.aisbukit"
+    ios:
+      bundleId: "com.atease.vsm.aisbukit"
+  bioNanoDev:
+    app:
+      name: "[Dev] Bio Nano Van Sales"
+    android:
+      applicationId: "com.atease.vsm.bionano.dev"
+    ios:
+      bundleId: "com.atease.vsm.bionano.dev"
+  bioNanoProd:
+    app:
+      name: "Bio Nano Van Sales"
+    android:
+      applicationId: "com.atease.vsm.bionano"
+    ios:
+      bundleId: "com.atease.vsm.bionano"
